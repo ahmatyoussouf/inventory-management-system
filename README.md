@@ -33,7 +33,7 @@ This program simulates a basic inventory system for a store. It allows users to 
 1. Make sure you have [Java JDK](https://www.oracle.com/java/technologies/downloads/) installed
 2. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/inventory-management-system.git
+   git clone https://github.com/ahmatyoussouf/inventory-management-system.git
    cd inventory-management-system
    ```
 3. Compile the Java file:
@@ -56,6 +56,12 @@ This program simulates a basic inventory system for a store. It allows users to 
 5. Exit
 Please choose an option (1-5):
 ```
+
+## 🔧 Known Limits
+
+- Data is kept in memory, so it is lost when the program closes.
+- Typing letters where a number is expected stops the program. Input checks are the next improvement.
+- The inventory holds up to 100 products.
 
 ## 📚 Course Info
 
